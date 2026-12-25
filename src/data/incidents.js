@@ -1,0 +1,232 @@
+export const incidents = [
+  {
+    id: 'INC-2041',
+    title: 'Two-vehicle collision at junction',
+    location: 'MG Road & Church Street, Bengaluru',
+    area: 'Central Bengaluru',
+    coordinatesLabel: '12.9738° N, 77.6096° E',
+    status: 'coordinating',
+    severity: 'high',
+    reportedAt: '18:12',
+    reportedDate: '24 Dec 2026',
+    participantCount: 6,
+    summary:
+      'A bystander opened this room after a collision at a busy junction. Details below are simulated sample data for the prototype.',
+    tasks: [
+      {
+        id: 't1',
+        title: 'Keep a clear path on the left lane',
+        owner: 'Bystander group',
+        state: 'in-progress',
+      },
+      {
+        id: 't2',
+        title: 'Share a consistent vehicle description',
+        owner: 'Unassigned',
+        state: 'open',
+      },
+      {
+        id: 't3',
+        title: 'Confirm the nearest identifiable landmark',
+        owner: 'Aisha K.',
+        state: 'done',
+      },
+    ],
+    participants: [
+      { id: 'p1', name: 'Aisha K.', role: 'Bystander', joined: '18:12' },
+      { id: 'p2', name: 'Rahul M.', role: 'Bystander', joined: '18:14' },
+      { id: 'p3', name: 'Priya S.', role: 'Responder (simulated)', joined: '18:16' },
+      { id: 'p4', name: 'Dev N.', role: 'Bystander', joined: '18:18' },
+    ],
+    timeline: [
+      {
+        id: 'tl1',
+        time: '18:12',
+        title: 'Incident room opened',
+        detail: 'A bystander started a temporary coordination room from the pavement.',
+        source: 'reported',
+      },
+      {
+        id: 'tl2',
+        time: '18:14',
+        title: 'Second bystander joined',
+        detail: 'Another person nearby added an observation about traffic flow.',
+        source: 'reported',
+      },
+      {
+        id: 'tl3',
+        time: '18:16',
+        title: 'Simulated responder joined',
+        detail: 'A coordinator reviewed the room and marked the landmark as verified.',
+        source: 'verified',
+      },
+      {
+        id: 'tl4',
+        time: '18:19',
+        title: 'Task added: keep left lane clear',
+        detail: 'Participants agreed this was the most useful on-scene action.',
+        source: 'reported',
+      },
+    ],
+    observations: [
+      {
+        id: 'o1',
+        author: 'Aisha K.',
+        role: 'Bystander',
+        time: '18:13',
+        text: 'Two cars stopped across the junction. One silver hatchback, one white SUV. Hazard lights are on.',
+        category: 'vehicles',
+        source: 'reported',
+      },
+      {
+        id: 'o2',
+        author: 'Rahul M.',
+        role: 'Bystander',
+        time: '18:15',
+        text: 'Crowd is gathering on the pavement. The left lane still has some movement.',
+        category: 'scene',
+        source: 'reported',
+      },
+      {
+        id: 'o3',
+        author: 'Priya S.',
+        role: 'Responder (simulated)',
+        time: '18:17',
+        text: 'Landmark confirmed as the Church Street junction with MG Road, opposite the bookshop corner.',
+        category: 'location',
+        source: 'verified',
+      },
+    ],
+  },
+  {
+    id: 'INC-2042',
+    title: 'Scooter fall near flyover ramp',
+    location: 'Outer Ring Road, HSR Layout, Bengaluru',
+    area: 'South-east Bengaluru',
+    coordinatesLabel: '12.9121° N, 77.6446° E',
+    status: 'reported',
+    severity: 'medium',
+    reportedAt: '17:48',
+    reportedDate: '24 Dec 2026',
+    participantCount: 3,
+    summary:
+      'A passer-by opened this room after seeing a scooter down near a ramp. This is sample data only.',
+    tasks: [
+      {
+        id: 't1',
+        title: 'Note whether the rider is moving independently',
+        owner: 'Bystander',
+        state: 'open',
+      },
+      {
+        id: 't2',
+        title: 'Describe nearby traffic speed',
+        owner: 'Unassigned',
+        state: 'open',
+      },
+    ],
+    participants: [
+      { id: 'p1', name: 'Meera L.', role: 'Bystander', joined: '17:48' },
+      { id: 'p2', name: 'Arjun P.', role: 'Bystander', joined: '17:51' },
+    ],
+    timeline: [
+      {
+        id: 'tl1',
+        time: '17:48',
+        title: 'Incident room opened',
+        detail: 'A passer-by started coordination from the service road.',
+        source: 'reported',
+      },
+      {
+        id: 'tl2',
+        time: '17:51',
+        title: 'Second participant joined',
+        detail: 'Another bystander added a location note.',
+        source: 'reported',
+      },
+    ],
+    observations: [
+      {
+        id: 'o1',
+        author: 'Meera L.',
+        role: 'Bystander',
+        time: '17:49',
+        text: 'Scooter is on its side near the ramp. Rider is sitting up on the kerb.',
+        category: 'scene',
+        source: 'reported',
+      },
+    ],
+  },
+  {
+    id: 'INC-2038',
+    title: 'Rear-end collision on service road',
+    location: 'Old Madras Road, Indiranagar, Bengaluru',
+    area: 'East Bengaluru',
+    coordinatesLabel: '12.9784° N, 77.6408° E',
+    status: 'contained',
+    severity: 'low',
+    reportedAt: '16:05',
+    reportedDate: '24 Dec 2026',
+    participantCount: 4,
+    summary:
+      'A low-speed collision on a service road. Vehicles were moved aside. Sample data for the prototype.',
+    tasks: [
+      {
+        id: 't1',
+        title: 'Move vehicles out of the live lane if it is safe to do so',
+        owner: 'Bystander group',
+        state: 'done',
+      },
+      {
+        id: 't2',
+        title: 'Record a short scene description',
+        owner: 'Nikhil R.',
+        state: 'done',
+      },
+    ],
+    participants: [
+      { id: 'p1', name: 'Nikhil R.', role: 'Bystander', joined: '16:05' },
+      { id: 'p2', name: 'Sana T.', role: 'Responder (simulated)', joined: '16:11' },
+    ],
+    timeline: [
+      {
+        id: 'tl1',
+        time: '16:05',
+        title: 'Incident room opened',
+        detail: 'A bystander started a room after a low-speed collision.',
+        source: 'reported',
+      },
+      {
+        id: 'tl2',
+        time: '16:11',
+        title: 'Scene marked contained',
+        detail: 'Vehicles were moved to the side. Coordination continued for a written summary.',
+        source: 'verified',
+      },
+    ],
+    observations: [
+      {
+        id: 'o1',
+        author: 'Nikhil R.',
+        role: 'Bystander',
+        time: '16:06',
+        text: 'Two cars, both still driveable. No fuel smell noticed. Traffic is using the main road.',
+        category: 'vehicles',
+        source: 'reported',
+      },
+      {
+        id: 'o2',
+        author: 'Sana T.',
+        role: 'Responder (simulated)',
+        time: '16:12',
+        text: 'Location verified as the Indiranagar service road, 50 metres before the metro pillar marked 12.',
+        category: 'location',
+        source: 'verified',
+      },
+    ],
+  },
+]
+
+export function getIncidentById(id) {
+  return incidents.find((incident) => incident.id === id)
+}
